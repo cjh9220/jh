@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  color: #1a1a2e;
+  background: #f8f9fc;
+}
+
+.header {
+  padding: 1.25rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #e8eaf0;
+}
+
+.header h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.header p {
+  font-size: 0.9rem;
+  color: #5a6070;
+  line-height: 1.5;
+}
+
+#map {
+  width: 100%;
+  height: calc(100vh - 88px);
+}
+
+.emoji-marker-container {
+  background: none;
+  border: none;
+}
+
+.emoji-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
+  transition: transform 0.15s ease;
+}
+
+.emoji-marker:hover {
+  transform: scale(1.2);
+}
+
+.popup-content {
+  min-width: 200px;
+}
+
+.popup-name {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.popup-category {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #4a6cf7;
+  background: #eef1fe;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.popup-description {
+  font-size: 0.875rem;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.popup-address {
+  font-size: 0.8rem;
+  color: #777;
+  line-height: 1.4;
+}
+
+.popup-address::before {
+  content: "📍 ";
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+}
